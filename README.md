@@ -1,16 +1,30 @@
-## Hi there 👋
+# Enzo Domingues Vieira de Mello e Silva
 
-<!--
-**EnzoDominguesASD/EnzoDominguesASD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do 2º ano do Ensino Médio integrado ao curso Técnico em Informática na ETEC Alberto Santos Dumont.
 
-Here are some ideas to get you started:
+Sou apaixonado por tecnologia e desenvolvimento web, buscando constantemente ampliar meus conhecimentos e aplicar boas práticas em projetos de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Áreas de Interesse
+- Desenvolvimento Web
+- Programação
+- Banco de Dados
+- Redes de Computadores
+- Suporte e Infraestrutura de TI
+
+### Conhecimentos
+- HTML
+- Lógica de Programação com Python
+- Instalação e Manutenção de Computadores
+- Operação e Configuração de Aplicativos
+
+### Atualmente Estudando
+- HTML, CSS e JavaScript
+- MySQL
+- Redes de Computadores
+
+### Objetivo
+Construir uma carreira sólida na área de tecnologia, adquirindo experiência prática e desenvolvendo soluções que gerem impacto positivo por meio da inovação e do aprendizado contínuo.
+
+### Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) 
